@@ -4,7 +4,8 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "<h1>welcome to my first website</h1><p>Made with flask</p>"
+    return "hello kuldip singh"
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="0.0.0.0")
+    
